@@ -1,0 +1,6 @@
+{
+  "name": "Kasir Kopi",
+  "description": "Aplikasi kasir modern offline untuk angkringan dan warung kopi dengan menu tap-cepat, pembayaran tunai/QRIS/e-wallet, struk 58mm, laporan omzet, dan kas laci.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
