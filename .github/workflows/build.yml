@@ -18,11 +18,14 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
+      - name: Siapkan Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Beri izin eksekusi Gradle
         run: chmod +x gradlew
 
       - name: Build Debug APK
-        run: ./gradlew assembleDebug
+        run: ./gradlew assembleDebug --stacktrace
 
       - name: Upload File APK
         uses: actions/upload-artifact@v4
